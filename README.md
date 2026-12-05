@@ -1,4 +1,4 @@
-<h2 align="center">Hey, I'm Koisan 👋</h2>
+<h2 align="center">Hey, I'm Koi 👋</h2>
 
 <p align="center">
   Developer and founder at <b>PlayState</b>.<br/>
